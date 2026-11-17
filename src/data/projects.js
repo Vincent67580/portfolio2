@@ -77,34 +77,34 @@ export const projects = [
     { label: "Export automatique CSV", icon: "bi:filetype-csv", color: "#0A7F42" }
   ]
 },
-{
-  id: 4,
-  title: "Web application recherche de restaurants",
-  description: "Développement d’une application web interactive permettant de localiser des restaurants autour d’une ville. Utilisation d'OpenStreetMap pour les données et Leaflet pour le rendu cartographique, avec options de filtrage par rayon et export CSV.",
-  image: "images/imageProjetRechercheRestaurant.png",
-  // Chemin vers ton fichier HTML de démo dans le dossier public
-  link: "projets/rechercheRestaurant.html", 
+// {
+//   id: 4,
+//   title: "Web application recherche de restaurants",
+//   description: "Développement d’une application web interactive permettant de localiser des restaurants autour d’une ville. Utilisation d'OpenStreetMap pour les données et Leaflet pour le rendu cartographique, avec options de filtrage par rayon et export CSV.",
+//   image: "images/imageProjetRechercheRestaurant.png",
+//   // Chemin vers ton fichier HTML de démo dans le dossier public
+//   link: "projets/rechercheRestaurant.html", 
   
-  tech: ["HTML", "CSS","JavaScript", "Leaflet", "APIs"],
+//   tech: ["HTML", "CSS","JavaScript", "Leaflet", "APIs"],
 
-  // Bibliothèques et API
-  details: [
-    { name: "JavaScript", icon: "logos:javascript" },
-    { name: "HTML5", icon: "vscode-icons:file-type-html" },
-    { name: "CSS3", icon: "simple-icons:css3", color: "#1572B6" },
-    { name: "Leaflet", icon: "simple-icons:leaflet", color: "#4A90E2" },
-    { name: "Overpass API", icon: "mdi:earth", color: "#2E7D32" },
-    { name: "Photon", icon: "mdi:map-marker-radius", color: "#FF5722" }
-  ],
+//   // Bibliothèques et API
+//   details: [
+//     { name: "JavaScript", icon: "logos:javascript" },
+//     { name: "HTML5", icon: "vscode-icons:file-type-html" },
+//     { name: "CSS3", icon: "simple-icons:css3", color: "#1572B6" },
+//     { name: "Leaflet", icon: "simple-icons:leaflet", color: "#4A90E2" },
+//     { name: "Overpass API", icon: "mdi:earth", color: "#2E7D32" },
+//     { name: "Photon", icon: "mdi:map-marker-radius", color: "#FF5722" }
+//   ],
 
-  // Fonctionnalités
-  features: [
-    { label: "Carte interactive Leaflet", icon: "mdi:map", color: "#4CAF50" },
-    { label: "Géocodage (Nominatim/Photon)", icon: "mdi:magnify", color: "#1565C0" },
-    { label: "Affichage détaillé des résultats", icon: "mdi:format-list-bulleted", color: "#FF9800" },
-    { label: "Export des données en CSV", icon: "bi:filetype-csv", color: "#0A7F42" }
-  ]
-},
+//   // Fonctionnalités
+//   features: [
+//     { label: "Carte interactive Leaflet", icon: "mdi:map", color: "#4CAF50" },
+//     { label: "Géocodage (Nominatim/Photon)", icon: "mdi:magnify", color: "#1565C0" },
+//     { label: "Affichage détaillé des résultats", icon: "mdi:format-list-bulleted", color: "#FF9800" },
+//     { label: "Export des données en CSV", icon: "bi:filetype-csv", color: "#0A7F42" }
+//   ]
+// },
 {
   id: 5,
   title: "Echéancier Fiscal - Excel & VBA",
@@ -235,5 +235,34 @@ export const projects = [
     { label: "Tri par proximité & Tarifs", icon: "mdi:sort-numeric-ascending", color: "#10B981" },
     { label: "Itinéraire vers la station", icon: "mdi:navigation-variant", color: "#8B5CF6" }
   ]
-}
+},
+
+{
+  id: 10, // Ajuste l'ID selon le nombre total de tes projets
+  title: "MiamMap - Recherche restaurant",
+  description: `Application web interactive haute performance développée en React (Vite) permettant de rechercher, filtrer et géolocaliser des restaurants en temps réel.
+
+Intègre les données libres d'OpenStreetMap (Nominatim et Overpass API) avec des requêtes résilientes pour contourner les blocages CORS, ainsi qu'un affichage riche des détails (horaires, contacts, accessibilité PMR).`,
+  image: "images/imageProjetMiamMap.png", 
+  link: "https://vincent67580.github.io/MiamMap/",
+  
+  tech: ["React", "Vite", "JavaScript", "API", "CSS"],
+  
+  details: [
+    { name: "React", icon: "logos:react" },
+    { name: "Vite", icon: "logos:vitejs" },
+    { name: "JavaScript", icon: "logos:javascript" },
+    { name: "Leaflet", icon: "simple-icons:leaflet", color: "#199900" },
+    { name: "OpenStreetMap API", icon: "mdi:map-marker", color: "#007ACC" },
+    { name: "CSS3", icon: "simple-icons:css3", color: "#1572B6" }
+  ],
+  
+  features: [
+    { label: "Géolocalisation & Recherche Nominatim", icon: "mdi:crosshairs-gps", color: "#3B82F6" },
+    { label: "Requêtes Overpass résilientes (Promise.any)", icon: "mdi:server-network", color: "#10B981" },
+    { label: "Rayon de recherche dynamique (1 à 20 km)", icon: "mdi:radar", color: "#EAB308" },
+    { label: "Filtres cuisine", icon: "mdi:theme-light-dark", color: "#8B5CF6" }
+  ]
+},
+
 ];
