@@ -14,6 +14,7 @@ import VeilleTeaser from './components/VeilleTeaser';
 import Contact from './components/Contact'; 
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import ScrollToTopButton from './components/ScrollToTopButton';
 
 // Import des pages détaillées
 import AllProjects from './pages/AllProjects';
@@ -65,6 +66,7 @@ function App() {
         </Routes>
 
         <Footer /> 
+        <ScrollToTopButton />
       </div>
     </Router>
   );
